@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { MapPin, Phone } from "lucide-react";
 import { NAV_LINKS, restaurant } from "@/lib/restaurant";
 
@@ -28,7 +29,16 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 md:grid-cols-4">
           <div>
-            <p className="font-display text-xl font-bold text-cream">TAŞ KAVURMA</p>
+            <div className="flex items-center gap-2.5">
+              <Image
+                src="/logo.png"
+                alt="Taş Kavurma logosu"
+                width={40}
+                height={40}
+                className="h-10 w-10 rounded-full"
+              />
+              <p className="font-display text-xl font-bold text-cream">TAŞ KAVURMA</p>
+            </div>
             <p className="mt-3 max-w-xs text-sm leading-relaxed">
               Türk mutfağının sıcak ve doyurucu lezzetleri.
             </p>

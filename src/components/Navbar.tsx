@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Menu, Phone, X } from "lucide-react";
 import { NAV_LINKS, restaurant } from "@/lib/restaurant";
 import Button from "./Button";
@@ -39,9 +40,17 @@ export default function Navbar() {
         >
           <Link
             href="/#top"
-            className="font-display text-xl font-bold tracking-wide text-cream md:text-2xl"
+            className="flex items-center gap-2.5 font-display text-xl font-bold tracking-wide text-cream md:text-2xl"
           >
-            TAŞ KAVURMA
+            <Image
+              src="/logo.png"
+              alt="Taş Kavurma logosu"
+              width={44}
+              height={44}
+              className="h-9 w-9 rounded-full md:h-11 md:w-11"
+              priority
+            />
+            <span>TAŞ KAVURMA</span>
           </Link>
 
           <ul className="hidden items-center gap-8 md:flex">
